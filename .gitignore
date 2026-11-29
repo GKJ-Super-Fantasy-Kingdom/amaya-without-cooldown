@@ -2,3 +2,11 @@ bin/
 obj/
 dist/
 .work/
+
+# Local development and generated files
+/.local/
+/.tmp/
+/.qa/
+__pycache__/
+.vs/
+*.user

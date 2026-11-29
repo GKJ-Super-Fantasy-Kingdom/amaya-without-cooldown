@@ -11,10 +11,12 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("more_relics", nargs="?", type=Path)
     parser.add_argument("bakery_uses_wheat", nargs="?", type=Path)
-    parser.add_argument("--game", type=Path, default=Path(r"D:\SteamLibrary\steamapps\common\Super Fantasy Kingdom"))
-    default_profile = Path(os.environ["APPDATA"]) / "Thunderstore Mod Manager/DataFolder/SuperFantasyKingdom/profiles/Daybook Dev"
-    parser.add_argument("--profile", type=Path, default=default_profile)
+    parser.add_argument("--game", type=Path, default=os.environ.get("GameDir") or None)
+
+    parser.add_argument("--profile", type=Path, default=os.environ.get("ProfileDir") or None)
     options = parser.parse_args()
+    if options.game is None or options.profile is None:
+        parser.error("set GameDir and ProfileDir or pass --game and --profile")
     packs = [p.resolve(strict=True) for p in [options.more_relics, options.bakery_uses_wheat] if p]
     root = Path(__file__).resolve().parents[2]
     work = root / ".work/compatibility"
