@@ -1,20 +1,21 @@
 # Current release
 
-Package `AmayaWithoutCooldown`. Source manifest version `0.1.5`.
+- Status — Local package verified.
+- Package — AmayaWithoutCooldown 0.1.6
+- Game — Super Fantasy Kingdom 0.8.071
+- ZIP filename — AmayaWithoutCooldown-0.1.6.zip
+- ZIP SHA-256 — d4cf4bab1ba7e6c25a82cdfaaa8100f86bff6026335622dc9879536a4d7a8e5e
+- DLL SHA-256 — 44da70a8e02d22385baed9a6237e4bf95a2cc16aaa8ea6e81a58440fdb73acac
+- Verified on — 2026-12-01
+- Evidence scope — Installed game checks, package verification and managed-code equivalence with the live-tested candidate.
 
 ## Build and package inputs
 
-- C# project and checks. [AmayaWithoutCooldown.csproj](../../AmayaWithoutCooldown.csproj) · [tests](../../tests)
-- Package manifest, icon, and recipe. [thunderstore/manifest.json](../../thunderstore/manifest.json) · [thunderstore/icon.png](../../thunderstore/icon.png) · [package.py](../../package.py)
-- Packaged README source. [thunderstore/README.md](../../thunderstore/README.md)
-- Approved screenshots. [docs/screenshots](../../docs/screenshots)
-- Working source license. [LICENSE](../../LICENSE)
-- Existing release and test receipts. [docs/store-listing-verification.md](../../docs/store-listing-verification.md)
+- [Build project](../../AmayaWithoutCooldown.csproj), [package recipe](../../package.py), [manifest](../../thunderstore/manifest.json), [player guide](../../thunderstore/README.md), and [icon](../../thunderstore/icon.png).
+- Source revision 3d2942566315686376a7885e429d89e4e46c8da1. The package was built from an isolated clean revision against Steam build 27039786 and the BepInEx 5 loader.
 
-## Release record
+## Verification
 
-- Verified public version `0.1.5` in Super Fantasy Kingdom → Mods. [Thunderstore listing](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/AmayaWithoutCooldown/)
-- Source tag `v0.1.5` at `7d0e4090e2735b9fe44910f4dd0c57bd2e474479`. [GitHub tag](https://github.com/GKJ-Super-Fantasy-Kingdom/amaya-without-cooldown/tree/v0.1.5)
-- Exact public ZIP SHA-256 `ee21c857f28d8cafc13257d1085b35a930f3e181bfb206889956ee73faf702ec`.
-- Packaged DLL SHA-256 `8e5e040493cdad36d70164919fb03691702367d8c9c509be294524b6fadce03d`.
-- An isolated source rebuild matched the public DLL after normalizing build metadata. The ZIP hash identifies the distributed archive.
+- Checked manifest, plugin name and version, archive member inventory, icon, README and license bytes.
+- Compared the release DLL with the candidate. Managed signatures, method bodies, exception handlers, dependency references, and embedded resources matched after allowing for version metadata.
+- The prior-version DLL loaded in the combined Human and Undead gameplay and Continue checks.
