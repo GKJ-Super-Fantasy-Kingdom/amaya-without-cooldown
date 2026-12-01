@@ -29,6 +29,8 @@ Captured in game on mod 0.1.5 with a virtual controller.
 
 ## Compatibility
 
+Runs on Super Fantasy Kingdom **0.8.071**.
+
 - Verified on Super Fantasy Kingdom **0.8.070** in Human and Undead, including in the combined [GKJ mod](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/) profile.
 - The shop can share the screen with [Daybook](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/Daybook/). [Weekly Contracts](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/WeeklyContracts/) rewards preserve Amaya’s sold slots and remaining stock.
 - With [More Relics](https://thunderstore.io/c/super-fantasy-kingdom/p/ownlyme/MoreRelics/), Amaya uses the active eligible relic pool. If a saved relic is no longer available, its slot shows **Sold** and the other offers keep their positions.
